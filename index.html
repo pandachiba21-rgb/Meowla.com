@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="aero">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meowla — meowla.com</title>
+<meta name="description" content="Indonesian animation content creator and indie game developer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Nunito:wght@400;700&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="fx" aria-hidden="true"></div>
+
+<div id="intro" aria-hidden="true">
+  <div class="intro-orb glass"><img src="assets/logo-meowla.jpg" alt=""></div>
+</div>
+
+<header class="bar">
+  <div class="themes glass" role="group" aria-label="Theme">
+    <button data-set="aero" class="on">Frutiger Aero</button>
+    <button data-set="cyber">Cyberpunk</button>
+    <button data-set="moe">Moe 2000s</button>
+    <button data-set="flat">Flat</button>
+    <button data-set="ios">iOS</button>
+  </div>
+  <div class="lang glass" role="group" aria-label="Language">
+    <button data-lang="id">Indonesia</button>
+    <button data-lang="en" class="on">English</button>
+  </div>
+</header>
+
+<main>
+  <div class="logo-plate glass"><img src="assets/logo-meowla.jpg" alt="Meowla"></div>
+
+  <section class="banner glass">
+    <img src="assets/banner.png" alt="Meowla banner">
+  </section>
+
+  <section class="welcome glass">
+    <p data-i18n="welcome"></p>
+    <button class="btn" id="donateBtn">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 21s-7.5-4.6-9.5-9.2C1.2 8.5 3 5 6.4 5c2 0 3.4 1 5.6 3 2.2-2 3.6-3 5.6-3 3.4 0 5.2 3.5 3.9 6.800C19.5 16.400 12 21 12 21z"/></svg>
+      <span data-i18n="donate"></span>
+    </button>
+  </section>
+
+  <section class="games">
+    <p class="games-lead glass" data-i18n="play"></p>
+    <div class="game-grid">
+      <a class="game glass" href="https://chiba-panda.itch.io/high-school-simulator" target="_blank" rel="noopener">
+        <div class="cover" data-initial="H"><img src="assets/games/high-school-simulator.png" alt="" onerror="this.remove()"></div>
+        <h2>High School Simulator</h2>
+        <span class="btn small"><span data-i18n="playBtn"></span></span>
+      </a>
+      <a class="game glass" href="https://chiba-panda.itch.io/royale-impact" target="_blank" rel="noopener">
+        <div class="cover" data-initial="R"><img src="assets/games/royale-impact.png" alt="" onerror="this.remove()"></div>
+        <h2>Royale Impact</h2>
+        <span class="btn small"><span data-i18n="playBtn"></span></span>
+      </a>
+    </div>
+  </section>
+
+  <footer>© meowla.com</footer>
+</main>
+
+<dialog id="donate" class="glass">
+  <img src="assets/qr-dana.jpg" alt="QR DANA" class="qr">
+  <p data-i18n="danaOnly"></p>
+  <button class="btn small" id="closeDonate" data-i18n="close"></button>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
